@@ -1,0 +1,20 @@
+{
+  "name": "markzportal-mcp",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "plugins": [
+    {
+      "name": "markzportal",
+      "source": "./",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "skills": [
+        "./skills/markzportal-design-file-to-wordpress",
+        "./skills/markzportal-design-file-what-changed",
+        "./skills/markzportal-design-file-social-image",
+        "./skills/markzportal-design-file-slides",
+        "./skills/markzportal-design-file-to-canva"
+      ]
+    }
+  ]
+}

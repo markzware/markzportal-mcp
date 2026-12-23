@@ -58,3 +58,32 @@ Claude asks on the first sign-in for every permission the server offers, includi
 ChatGPT and Claude may ask you to sign in again after about an hour.
 
 Try `List my recent conversions.`
+
+## Skills
+
+These skills need the MarkzPortal server connected, a local executor, and `python3`. Codex and Claude Code can run them. They do not use OmniMarkz. They start an `mzjson` conversion.
+
+ChatGPT on the web and Claude in the browser do not run these skills. Cursor cannot install them from this page while Cursor cannot connect.
+
+Connect the server first with the sections above. Then install the skills.
+
+Codex:
+
+```bash
+codex plugin marketplace add markzware/markzportal-mcp
+codex plugin add markzportal@markzportal-mcp
+```
+
+Claude Code:
+
+```text
+/plugin marketplace add markzware/markzportal-mcp
+/plugin install markzportal@markzportal-mcp
+```
+
+- `markzportal-design-file-to-wordpress` — WordPress draft from a design file
+- `markzportal-design-file-what-changed` — what changed between two versions
+- `markzportal-design-file-social-image` — social image and caption
+- `markzportal-design-file-slides` — slides from a design file
+- `markzportal-design-file-to-canva` — Canva design from a design file
+

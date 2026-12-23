@@ -1,0 +1,34 @@
+{
+  "name": "markzportal",
+  "marketplace": "markzportal-mcp",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "description": "This plugin holds these MarkzPortal skills: markzportal-design-file-to-wordpress, markzportal-design-file-what-changed, markzportal-design-file-social-image, markzportal-design-file-slides, and markzportal-design-file-to-canva. Each skill reads an InDesign, Publisher, QuarkXPress, or PDF file. Connect the MarkzPortal MCP server from this repository’s README before a skill can convert. The plugin needs a local executor and does not run in ChatGPT on the web.",
+  "author": {
+    "name": "Markzware"
+  },
+  "skills": [
+    "./skills/markzportal-design-file-to-wordpress",
+    "./skills/markzportal-design-file-what-changed",
+    "./skills/markzportal-design-file-social-image",
+    "./skills/markzportal-design-file-slides",
+    "./skills/markzportal-design-file-to-canva"
+  ],
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "MarkzPortal",
+    "shortDescription": "Skills for design files",
+    "longDescription": "This plugin holds these MarkzPortal skills: markzportal-design-file-to-wordpress, markzportal-design-file-what-changed, markzportal-design-file-social-image, markzportal-design-file-slides, and markzportal-design-file-to-canva. Each skill reads an InDesign, Publisher, QuarkXPress, or PDF file. Connect the MarkzPortal MCP server from this repository’s README before a skill can convert. The plugin needs a local executor and does not run in ChatGPT on the web.",
+    "developerName": "Markzware",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://markzware.com",
+    "supportURL": "https://markzware.com/support/",
+    "defaultPrompt": [
+      "Turn this InDesign file into a WordPress draft.",
+      "What text and photos changed between these two design files?",
+      "Make a social image and caption from this design file."
+    ],
+    "repository": "https://github.com/markzware/markzportal-mcp"
+  }
+}
